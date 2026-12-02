@@ -1,5 +1,7 @@
 # Currency Conversion
 
+- **Source:** [LeetCode – Currency Conversion](https://leetcode.com/project/?detail=currency-conversion)
+- **Language:** Python 3.11
 - **Difficulty:** Easy
 - **Time Limit:** 60 min
 - **AI Agent:** Allowed
